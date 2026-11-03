@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { AdSlot } from "@/components/ad-slot";
+import { MoreFromPathway } from "@/components/more-from-pathway";
 import { Mark } from "@/lib/logo";
 import { UserButton } from "@/lib/auth/gates";
 
@@ -25,7 +26,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       </header>
       {children}
       <footer className="mx-auto max-w-6xl px-4 py-8">
-        <AdSlot slot="footer-banner" />
+        <MoreFromPathway />
+        <div className="mt-8">
+          <AdSlot slot="footer-banner" />
+        </div>
       </footer>
     </div>
   );

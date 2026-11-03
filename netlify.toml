@@ -12,3 +12,10 @@
 [build.environment]
   NODE_VERSION = "22"
   NPM_FLAGS = "--no-audit --no-fund"
+
+# Android Digital Asset Links (Trusted Web Activity). Served from public/.well-known/assetlinks.json.
+[[headers]]
+  for = "/.well-known/assetlinks.json"
+  [headers.values]
+    Content-Type = "application/json"
+    Cache-Control = "public, max-age=300"
