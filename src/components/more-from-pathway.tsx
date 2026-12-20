@@ -2,10 +2,10 @@
 const APPS = [
   {
     name: "Pathway Permissions",
-    href: "https://play.google.com/store/apps/details?id=com.pathwaydevs.permissions",
+    href: "https://pathwaydevs.tech/apps/",
     blurb:
       "See what your apps can see. Plain-English permissions, clear risk flags and a power mode for Android.",
-    cta: "Coming to Google Play",
+    cta: "Learn more",
   },
   {
     name: "PolicyPilot",
@@ -17,7 +17,7 @@ const APPS = [
     name: "Pathway Total Compliance",
     href: "https://pathwayapps.tech",
     blurb:
-      "A privacy policy and terms in minutes. Answer a short questionnaire, download a ready-to-edit policy. Free, no account.",
+      "Website privacy policy, terms of service, and compliance suite built from a guided questionnaire.",
     cta: "Open Total Compliance",
   },
   {

@@ -81,3 +81,6 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Hide Netlify injected badge */
+#nl-badge-frame, iframe[src*="netlify.com"], [data-netlify-badge] { display: none !important; visibility: hidden !important; width: 0 !important; height: 0 !important; }
